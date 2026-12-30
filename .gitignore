@@ -1,0 +1,74 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Node / Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.next-*/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+# Databases and local caches
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+huggingface_cache/
+
+# Private client datasets (do not publish or commit)
+data/raw/*
+data/processed/*
+data/splits/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+
+# Prediction export containing client catalog rows
+outputs/metrics/baseline_predictions.csv
+
+# Large ML weight files (>50 MB / >100 MB GitHub limit — download via scripts/fetch_encoder.py)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Non-production experiment checkpoints & secondary encoder directory
+models/distilbert_supervised_*/
+models/encoders/all-MiniLM-L6-v2/
+
+# Local IDE configuration
+.vscode/
+
+# Milestone submission packages & PDFs (keep locally, exclude from GitHub)
+SUBMISSION_READY/
+*.zip
+
+# Local UI reference assets & verification artifacts (keep locally, exclude from GitHub)
+UI_REFERENCES/
+frontend_redesign_verification/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

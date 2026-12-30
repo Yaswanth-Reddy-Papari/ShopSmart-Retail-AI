@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-12-29T13:19:31.437818+00:00",
+  "files": [
+    {
+      "filename": "aiml_shopmart_products.csv",
+      "relative_path": "data\\raw\\aiml_shopmart_products.csv",
+      "size_bytes": 771821,
+      "sha256": "90876f2bf60aebe97418fc985aaf8e323ac8f216f2ac3b88f053a31fb08ce3d2"
+    },
+    {
+      "filename": "aiml_product_reviews.csv",
+      "relative_path": "data\\raw\\aiml_product_reviews.csv",
+      "size_bytes": 88574,
+      "sha256": "af496bfc63db863f784a0e7468f0ffdcef7bfb327c5b67cfe64ef7fb02816850"
+    },
+    {
+      "filename": "aiml_ecommerce_tests.json",
+      "relative_path": "data\\raw\\aiml_ecommerce_tests.json",
+      "size_bytes": 12091,
+      "sha256": "49475be09483dedfb79c50a8bc48cc877308d63304a8e9cd531c27eb17ef69ec"
+    }
+  ]
+}

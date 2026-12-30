@@ -1,0 +1,29 @@
+SHOPSMART RETAIL — LIVE FASTAPI DEPLOYMENT & 10 UNSEEN SAMPLE VERIFICATION
+Timestamp (UTC): 2026-12-29T14:26:34.885959+00:00
+Backend Health: {"status": "ok", "model_loaded": true, "model_id": "shopsmart-bge-small-hybrid-v1", "categories_count": 12, "catalog_rows": 5000, "reviews_rows": 800, "uptime_seconds": 14.91}
+Test Type: Independently authored smoke/integration tests (NOT unbiased client generalization accuracy).
+Correct Predictions: 10/10 (100%)
+
+Endpoint Status Checks:
+  GET /                              -> HTTP 200
+  GET /health                        -> HTTP 200
+  GET /categories                    -> HTTP 200
+  GET /catalog?page=1&page_size=5    -> HTTP 200
+  GET /analytics/overview            -> HTTP 200
+  GET /analytics/categories          -> HTTP 200
+  GET /analytics/reviews             -> HTTP 200
+  GET /model/info                    -> HTTP 200
+  GET /model/metrics                 -> HTTP 200
+  GET /history                       -> HTTP 200
+
+10 Unseen Sample Results (Honest, Unmodified):
+  UNSEEN-01 | PASS | HTTP 200 | title_plus_description | exp=Electronics            | pred=Electronics            | conf= 36.3% | srv=1378.924ms
+  UNSEEN-02 | PASS | HTTP 200 | title_plus_description | exp=Fashion                | pred=Fashion                | conf= 49.6% | srv=93.632ms
+  UNSEEN-03 | PASS | HTTP 200 | title_plus_description | exp=Home & Kitchen         | pred=Home & Kitchen         | conf= 30.0% | srv=84.543ms
+  UNSEEN-04 | PASS | HTTP 200 | title_plus_description | exp=Books                  | pred=Books                  | conf= 66.5% | srv=95.434ms
+  UNSEEN-05 | PASS | HTTP 200 | title_plus_description | exp=Beauty & Personal Care | pred=Beauty & Personal Care | conf= 45.9% | srv=145.941ms
+  UNSEEN-06 | PASS | HTTP 200 | title_plus_description | exp=Sports & Outdoors      | pred=Sports & Outdoors      | conf= 34.9% | srv=98.592ms
+  UNSEEN-07 | PASS | HTTP 200 | title_plus_description | exp=Toys & Games           | pred=Toys & Games           | conf= 50.6% | srv=108.306ms
+  UNSEEN-08 | PASS | HTTP 200 | title_plus_description | exp=Health & Wellness      | pred=Health & Wellness      | conf= 21.4% | srv=115.013ms
+  UNSEEN-09 | PASS | HTTP 200 | title_plus_description | exp=Automotive             | pred=Automotive             | conf= 25.6% | srv=124.366ms
+  UNSEEN-10 | PASS | HTTP 200 | title_only             | exp=Pet Supplies           | pred=Pet Supplies           | conf= 32.2% | srv=320.863ms

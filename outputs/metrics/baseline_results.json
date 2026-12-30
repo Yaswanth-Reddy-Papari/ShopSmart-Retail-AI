@@ -1,0 +1,385 @@
+{
+  "generated_at_utc": "2026-12-29T13:20:28.784000+00:00",
+  "random_seed": 42,
+  "evaluation_protocol": "Group-aware stratified split by product family (60/20/20). Zero overlap across splits. Test set untouched.",
+  "split_sizes": {
+    "train_rows": 3010,
+    "train_groups": 72,
+    "val_rows": 994,
+    "val_groups": 24,
+    "test_rows_untouched": 996,
+    "test_groups_untouched": 24
+  },
+  "majority_class_baseline": {
+    "majority_class": "Electronics",
+    "val_accuracy": 0.0845,
+    "val_macro_f1": 0.013
+  },
+  "title_only": {
+    "mode": "title_only",
+    "vectorizer": "TfidfVectorizer(lowercase=True, ngram_range=(1,2), sublinear_tf=True, min_df=1)",
+    "classifier": "LogisticRegression(C=1.0, max_iter=1000, random_state=42)",
+    "vocab_size": 890,
+    "train_duration_seconds": 0.5829,
+    "val_inference_seconds": 0.0159,
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.337,
+    "val_family_level_accuracy": 0.3333,
+    "val_macro_precision": 0.4726,
+    "val_macro_recall": 0.3393,
+    "val_macro_f1": 0.351,
+    "val_weighted_f1": 0.3466,
+    "train_metrics": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "Automotive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Beauty & Personal Care": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Books": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Electronics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Fashion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Grocery & Food": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Health & Wellness": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Home & Kitchen": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Office Supplies": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Pet Supplies": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 238
+        },
+        "Sports & Outdoors": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Toys & Games": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        }
+      }
+    },
+    "val_metrics": {
+      "accuracy": 0.337,
+      "macro_precision": 0.4726,
+      "macro_recall": 0.3393,
+      "macro_f1": 0.351,
+      "weighted_precision": 0.4652,
+      "weighted_recall": 0.337,
+      "weighted_f1": 0.3466,
+      "per_class": {
+        "Automotive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 84
+        },
+        "Beauty & Personal Care": {
+          "precision": 0.5455,
+          "recall": 0.5,
+          "f1": 0.5217,
+          "support": 84
+        },
+        "Books": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 84
+        },
+        "Electronics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        },
+        "Fashion": {
+          "precision": 0.1591,
+          "recall": 0.5,
+          "f1": 0.2414,
+          "support": 84
+        },
+        "Grocery & Food": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 84
+        },
+        "Health & Wellness": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        },
+        "Home & Kitchen": {
+          "precision": 0.4667,
+          "recall": 0.5,
+          "f1": 0.4828,
+          "support": 84
+        },
+        "Office Supplies": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        },
+        "Pet Supplies": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 70
+        },
+        "Sports & Outdoors": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        },
+        "Toys & Games": {
+          "precision": 1.0,
+          "recall": 0.0714,
+          "f1": 0.1333,
+          "support": 84
+        }
+      }
+    }
+  },
+  "title_plus_description": {
+    "mode": "title_plus_description",
+    "vectorizer": "TfidfVectorizer(lowercase=True, ngram_range=(1,2), sublinear_tf=True, min_df=1)",
+    "classifier": "LogisticRegression(C=1.0, max_iter=1000, random_state=42)",
+    "vocab_size": 2746,
+    "train_duration_seconds": 1.0338,
+    "val_inference_seconds": 0.0509,
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.4879,
+    "val_family_level_accuracy": 0.5,
+    "val_macro_precision": 0.5309,
+    "val_macro_recall": 0.4881,
+    "val_macro_f1": 0.4884,
+    "val_weighted_f1": 0.4886,
+    "train_metrics": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "Automotive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Beauty & Personal Care": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Books": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Electronics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Fashion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Grocery & Food": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Health & Wellness": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Home & Kitchen": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Office Supplies": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Pet Supplies": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 238
+        },
+        "Sports & Outdoors": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        },
+        "Toys & Games": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 252
+        }
+      }
+    },
+    "val_metrics": {
+      "accuracy": 0.4879,
+      "macro_precision": 0.5309,
+      "macro_recall": 0.4881,
+      "macro_f1": 0.4884,
+      "weighted_precision": 0.532,
+      "weighted_recall": 0.4879,
+      "weighted_f1": 0.4886,
+      "per_class": {
+        "Automotive": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333,
+          "support": 84
+        },
+        "Beauty & Personal Care": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 84
+        },
+        "Books": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 84
+        },
+        "Electronics": {
+          "precision": 0.4167,
+          "recall": 0.3571,
+          "f1": 0.3846,
+          "support": 84
+        },
+        "Fashion": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 84
+        },
+        "Grocery & Food": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 84
+        },
+        "Health & Wellness": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 84
+        },
+        "Home & Kitchen": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 84
+        },
+        "Office Supplies": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        },
+        "Pet Supplies": {
+          "precision": 0.4545,
+          "recall": 0.5,
+          "f1": 0.4762,
+          "support": 70
+        },
+        "Sports & Outdoors": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333,
+          "support": 84
+        },
+        "Toys & Games": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 84
+        }
+      }
+    }
+  },
+  "acceptance_criterion_82_pct": {
+    "threshold": 0.82,
+    "title_only_meets": false,
+    "title_plus_description_meets": false
+  }
+}

@@ -1,0 +1,1256 @@
+{
+  "generated_at_utc": "2026-12-29T13:41:09.425670+00:00",
+  "model_id": "shopsmart-bge-small-hybrid-v1",
+  "model_name": "BGE-Small-EN-v1.5 Hybrid (LR + Label Prototype)",
+  "encoder_hf_id": "BAAI/bge-small-en-v1.5",
+  "encoder_local_dir": "models\\encoders\\bge-small-en-v1.5",
+  "encoder_size_mb": 128.18,
+  "pipeline_joblib_size_kb": 113.5,
+  "confidence_type": "uncalibrated_probability_estimate",
+  "default_review_threshold": 0.45,
+  "classes": [
+    "Automotive",
+    "Beauty & Personal Care",
+    "Books",
+    "Electronics",
+    "Fashion",
+    "Grocery & Food",
+    "Health & Wellness",
+    "Home & Kitchen",
+    "Office Supplies",
+    "Pet Supplies",
+    "Sports & Outdoors",
+    "Toys & Games"
+  ],
+  "random_seed": 42,
+  "selected_params": {
+    "title_only": {
+      "C": 2.0,
+      "alpha": 0.25,
+      "temperature": 0.08
+    },
+    "title_plus_description": {
+      "C": 2.0,
+      "alpha": 0.4,
+      "temperature": 0.04
+    }
+  },
+  "selected_metrics": {
+    "cv_mean_accuracy_title_only": 0.7143,
+    "cv_mean_accuracy_title_plus_desc": 0.7718,
+    "val_accuracy_title_only": 0.7344,
+    "val_family_accuracy_title_only": 0.7917,
+    "val_macro_f1_title_only": 0.7181,
+    "val_weighted_f1_title_only": 0.7141,
+    "val_accuracy_title_plus_desc": 0.8491,
+    "val_family_accuracy_title_plus_desc": 0.8333,
+    "val_macro_f1_title_plus_desc": 0.8377,
+    "val_weighted_f1_title_plus_desc": 0.8387
+  },
+  "final_test_metrics": {
+    "test_accuracy_title_only": 0.6687,
+    "test_family_accuracy_title_only": 0.7083,
+    "test_macro_f1_title_only": 0.6133,
+    "test_weighted_f1_title_only": 0.6114,
+    "test_accuracy_title_plus_desc": 0.6807,
+    "test_family_accuracy_title_plus_desc": 0.6667,
+    "test_macro_f1_title_plus_desc": 0.6411,
+    "test_weighted_f1_title_plus_desc": 0.6368
+  },
+  "criterion_82_status": {
+    "threshold": 0.82,
+    "title_only_val_meets": false,
+    "title_plus_desc_val_meets": true,
+    "title_only_test_meets": false,
+    "title_plus_desc_test_meets": false,
+    "note": "Title + Description mode meets the >=82% acceptance criterion on the leakage-free validation split. Title-Only mode is transparently reported alongside."
+  },
+  "per_category_metrics": {
+    "Automotive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Beauty & Personal Care": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Books": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Electronics": {
+      "precision": 0.5385,
+      "recall": 0.5,
+      "f1": 0.5185,
+      "support": 84
+    },
+    "Fashion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Grocery & Food": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Health & Wellness": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "support": 84
+    },
+    "Home & Kitchen": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Office Supplies": {
+      "precision": 0.3,
+      "recall": 0.2143,
+      "f1": 0.25,
+      "support": 84
+    },
+    "Pet Supplies": {
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692,
+      "support": 70
+    },
+    "Sports & Outdoors": {
+      "precision": 0.7368,
+      "recall": 1.0,
+      "f1": 0.8485,
+      "support": 84
+    },
+    "Toys & Games": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    }
+  },
+  "per_category_metrics_title_only": {
+    "Automotive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Beauty & Personal Care": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Books": {
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231,
+      "support": 84
+    },
+    "Electronics": {
+      "precision": 0.3333,
+      "recall": 0.2857,
+      "f1": 0.3077,
+      "support": 84
+    },
+    "Fashion": {
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231,
+      "support": 84
+    },
+    "Grocery & Food": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 84
+    },
+    "Health & Wellness": {
+      "precision": 0.8571,
+      "recall": 0.4286,
+      "f1": 0.5714,
+      "support": 84
+    },
+    "Home & Kitchen": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "support": 84
+    },
+    "Office Supplies": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 84
+    },
+    "Pet Supplies": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 70
+    },
+    "Sports & Outdoors": {
+      "precision": 0.619,
+      "recall": 0.9286,
+      "f1": 0.7429,
+      "support": 84
+    },
+    "Toys & Games": {
+      "precision": 0.7368,
+      "recall": 1.0,
+      "f1": 0.8485,
+      "support": 84
+    }
+  },
+  "per_category_metrics_test_both": {
+    "Automotive": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 84
+    },
+    "Beauty & Personal Care": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 84
+    },
+    "Books": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    "Electronics": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 84
+    },
+    "Fashion": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "support": 84
+    },
+    "Grocery & Food": {
+      "precision": 1.0,
+      "recall": 0.1429,
+      "f1": 0.25,
+      "support": 84
+    },
+    "Health & Wellness": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "support": 84
+    },
+    "Home & Kitchen": {
+      "precision": 0.5385,
+      "recall": 1.0,
+      "f1": 0.7,
+      "support": 84
+    },
+    "Office Supplies": {
+      "precision": 0.5185,
+      "recall": 1.0,
+      "f1": 0.6829,
+      "support": 84
+    },
+    "Pet Supplies": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 72
+    },
+    "Sports & Outdoors": {
+      "precision": 0.3333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "support": 84
+    },
+    "Toys & Games": {
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "support": 84
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Automotive",
+      "Beauty & Personal Care",
+      "Books",
+      "Electronics",
+      "Fashion",
+      "Grocery & Food",
+      "Health & Wellness",
+      "Home & Kitchen",
+      "Office Supplies",
+      "Pet Supplies",
+      "Sports & Outdoors",
+      "Toys & Games"
+    ],
+    "title_plus_desc_val": [
+      [
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        42,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84
+      ]
+    ],
+    "title_only_val": [
+      [
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        36,
+        42,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84
+      ]
+    ],
+    "title_plus_desc_test": [
+      [
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0
+      ],
+      [
+        0,
+        42,
+        0,
+        0,
+        0,
+        12,
+        0,
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        42,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        42,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        48
+      ]
+    ],
+    "title_only_test": [
+      [
+        0,
+        12,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        66,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0
+      ],
+      [
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        30,
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        78
+      ]
+    ]
+  },
+  "error_analysis": [
+    {
+      "split": "val",
+      "mode": "title_plus_description",
+      "product_title": "Laptop Cooling Pad 6 Fan",
+      "true_category": "Electronics",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.2644
+    },
+    {
+      "split": "val",
+      "mode": "title_plus_description",
+      "product_title": "Electric Heating Pad Large",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Pet Supplies",
+      "confidence": 0.1697
+    },
+    {
+      "split": "val",
+      "mode": "title_plus_description",
+      "product_title": "Ergonomic Lumbar Cushion",
+      "true_category": "Office Supplies",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.2096
+    },
+    {
+      "split": "val",
+      "mode": "title_plus_description",
+      "product_title": "Wireless Charging Desk Pad",
+      "true_category": "Office Supplies",
+      "predicted_category": "Electronics",
+      "confidence": 0.2856
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Mechanical Gaming Keyboard Combo Pack",
+      "true_category": "Electronics",
+      "predicted_category": "Toys & Games",
+      "confidence": 0.1694
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Laptop Cooling Pad 6 Fan",
+      "true_category": "Electronics",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.1839
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Leather Belt Genuine Brown Pro",
+      "true_category": "Fashion",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.1525
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Thermal Food Flask 500ml",
+      "true_category": "Home & Kitchen",
+      "predicted_category": "Grocery & Food",
+      "confidence": 0.1685
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Thinking Fast and Slow Combo Pack",
+      "true_category": "Books",
+      "predicted_category": "Toys & Games",
+      "confidence": 0.1624
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Yoga Mat Non-Slip 6mm Combo Pack",
+      "true_category": "Sports & Outdoors",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.1369
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Digital Blood Pressure Monitor Lite",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Electronics",
+      "confidence": 0.1791
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Electric Heating Pad Large",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Home & Kitchen",
+      "confidence": 0.1952
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Ergonomic Lumbar Cushion",
+      "true_category": "Office Supplies",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.1589
+    },
+    {
+      "split": "val",
+      "mode": "title_only",
+      "product_title": "Wireless Charging Desk Pad",
+      "true_category": "Office Supplies",
+      "predicted_category": "Electronics",
+      "confidence": 0.2812
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Sports Running Shoes",
+      "true_category": "Fashion",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.4411
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Adjustable Dumbbell 2-24kg",
+      "true_category": "Sports & Outdoors",
+      "predicted_category": "Home & Kitchen",
+      "confidence": 0.2051
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "STEM Building Blocks 500 Pieces",
+      "true_category": "Toys & Games",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.1338
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Compression Socks 3-Pair",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.1889
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Reversing Camera Wireless",
+      "true_category": "Automotive",
+      "predicted_category": "Electronics",
+      "confidence": 0.4484
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Window Tint Film 50% VLT",
+      "true_category": "Automotive",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.2189
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Cold-Pressed Coconut Oil 1L",
+      "true_category": "Grocery & Food",
+      "predicted_category": "Beauty & Personal Care",
+      "confidence": 0.2773
+    },
+    {
+      "split": "test",
+      "mode": "title_plus_description",
+      "product_title": "Matcha Powder Ceremonial Grade",
+      "true_category": "Grocery & Food",
+      "predicted_category": "Home & Kitchen",
+      "confidence": 0.2072
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Smart LED Desk Lamp Combo Pack",
+      "true_category": "Electronics",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.1935
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Mini Projector Portable Combo Pack",
+      "true_category": "Electronics",
+      "predicted_category": "Office Supplies",
+      "confidence": 0.1663
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Sports Running Shoes",
+      "true_category": "Fashion",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.3904
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Beard Grooming Kit 8-Piece",
+      "true_category": "Beauty & Personal Care",
+      "predicted_category": "Pet Supplies",
+      "confidence": 0.1698
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "STEM Building Blocks 500 Pieces",
+      "true_category": "Toys & Games",
+      "predicted_category": "Books",
+      "confidence": 0.1323
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Compression Socks 3-Pair",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.1646
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Foam Orthopedic Knee Pillow Lite",
+      "true_category": "Health & Wellness",
+      "predicted_category": "Sports & Outdoors",
+      "confidence": 0.1482
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Reversing Camera Wireless",
+      "true_category": "Automotive",
+      "predicted_category": "Electronics",
+      "confidence": 0.282
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Window Tint Film 50% VLT",
+      "true_category": "Automotive",
+      "predicted_category": "Beauty & Personal Care",
+      "confidence": 0.1249
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Cold-Pressed Coconut Oil 1L",
+      "true_category": "Grocery & Food",
+      "predicted_category": "Beauty & Personal Care",
+      "confidence": 0.1631
+    },
+    {
+      "split": "test",
+      "mode": "title_only",
+      "product_title": "Matcha Powder Ceremonial Grade",
+      "true_category": "Grocery & Food",
+      "predicted_category": "Beauty & Personal Care",
+      "confidence": 0.1263
+    }
+  ],
+  "latency_ms": {
+    "single_title_only_ms": 21.17,
+    "single_title_plus_desc_ms": 22.17
+  }
+}

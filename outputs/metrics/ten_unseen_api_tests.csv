@@ -1,0 +1,11 @@
+sample_id,product_title,input_mode,expected_category,predicted_category,confidence,manual_review_recommended,inference_ms_server,http_roundtrip_ms,http_status,correct
+UNSEEN-01,USB Type-C Multiport Hub 7-in-1,title_plus_description,Electronics,Electronics,0.3633,True,1378.924,1394.5,200,True
+UNSEEN-02,Men's Merino Wool Crew Sweater,title_plus_description,Fashion,Fashion,0.4958,False,93.632,103.34,200,True
+UNSEEN-03,Ceramic Pour-Over Coffee Dripper,title_plus_description,Home & Kitchen,Home & Kitchen,0.2998,True,84.543,95.84,200,True
+UNSEEN-04,Introduction to Statistical Learning Paperback,title_plus_description,Books,Books,0.6653,False,95.434,106.7,200,True
+UNSEEN-05,Hydrating Hyaluronic Acid Face Gel,title_plus_description,Beauty & Personal Care,Beauty & Personal Care,0.4585,False,145.941,159.45,200,True
+UNSEEN-06,Inflatable Stand-Up Paddleboard 10ft,title_plus_description,Sports & Outdoors,Sports & Outdoors,0.3487,True,98.592,131.16,200,True
+UNSEEN-07,Remote Control Dinosaur Figure,title_plus_description,Toys & Games,Toys & Games,0.5057,False,108.306,123.97,200,True
+UNSEEN-08,Infrared Forehead Fever Scanner,title_plus_description,Health & Wellness,Health & Wellness,0.2138,True,115.013,130.11,200,True
+UNSEEN-09,Microfiber Car Wash Mitt Twin Pack,title_plus_description,Automotive,Automotive,0.2558,True,124.366,138.44,200,True
+UNSEEN-10,Silicone Lick Mat for Large Dogs,title_only,Pet Supplies,Pet Supplies,0.3222,True,320.863,336.68,200,True

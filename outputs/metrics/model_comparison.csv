@@ -1,0 +1,25 @@
+mode,model_name,family,features,best_params,cv_mean_accuracy,cv_std_accuracy,train_accuracy,val_accuracy,val_family_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,fit_cv_seconds
+title_only,MultinomialNB (Word 1-2),MultinomialNB,"word(1,2)","{""clf__alpha"": 1.0}",0.2551,0.0774,1.0,0.3431,0.3333,0.3742,0.3452,0.3365,0.3318,0.918
+title_only,MultinomialNB (Word+Char),MultinomialNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 1.0}",0.217,0.0789,1.0,0.4095,0.4167,0.4885,0.4107,0.4219,0.4184,3.934
+title_only,ComplementNB (Word 1-2),ComplementNB,"word(1,2)","{""clf__alpha"": 0.5}",0.2672,0.0933,1.0,0.331,0.3333,0.3668,0.3333,0.3278,0.323,0.929
+title_only,ComplementNB (Word+Char),ComplementNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.1929,0.0793,1.0,0.3732,0.375,0.4444,0.375,0.3792,0.3751,3.911
+title_only,LogisticRegression (Word 1-2),LogisticRegression,"word(1,2)","{""clf__C"": 10.0}",0.2431,0.0756,1.0,0.3431,0.3333,0.4165,0.3452,0.3591,0.3547,1.733
+title_only,LogisticRegression (Char 3-5),LogisticRegression,"char_wb(3,5)","{""clf__C"": 0.5}",0.213,0.08,1.0,0.3159,0.3333,0.3871,0.3155,0.3194,0.3176,16.387
+title_only,LogisticRegression (Word+Char),LogisticRegression,"word(1,2)+char_wb(3,5)","{""clf__C"": 1.0}",0.219,0.0778,1.0,0.4155,0.4167,0.4931,0.4167,0.4278,0.4244,16.011
+title_plus_description,MultinomialNB (Word 1-2),MultinomialNB,"word(1,2)","{""clf__alpha"": 0.05}",0.4004,0.1628,1.0,0.3853,0.375,0.4888,0.381,0.4126,0.4175,2.259
+title_plus_description,MultinomialNB (Word+Char),MultinomialNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.4022,0.0594,1.0,0.4577,0.4583,0.5595,0.4583,0.4797,0.477,13.292
+title_plus_description,ComplementNB (Word 1-2),ComplementNB,"word(1,2)","{""clf__alpha"": 0.5}",0.3764,0.1037,1.0,0.4165,0.4167,0.4286,0.4107,0.3996,0.4052,2.002
+title_plus_description,ComplementNB (Word+Char),ComplementNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.4159,0.1354,1.0,0.3803,0.375,0.372,0.375,0.3583,0.3634,12.988
+title_plus_description,LogisticRegression (Word 1-2),LogisticRegression,"word(1,2)","{""clf__C"": 2.0}",0.3744,0.0795,1.0,0.4879,0.5,0.5309,0.4881,0.4884,0.4886,6.148
+title_plus_description,LogisticRegression (Char 3-5),LogisticRegression,"char_wb(3,5)","{""clf__C"": 10.0}",0.3859,0.1119,1.0,0.4648,0.4583,0.4311,0.4583,0.4264,0.4324,21.505
+title_plus_description,LogisticRegression (Word+Char),LogisticRegression,"word(1,2)+char_wb(3,5)","{""clf__C"": 2.0}",0.3921,0.1191,1.0,0.501,0.5,0.4654,0.494,0.4639,0.4704,23.183
+title_only,MiniLM-L6-v2 Embeddings + Logistic Regression,PretrainedSemantic+LR,all-MiniLM-L6-v2 (mean),"{""C"": 2.0}",0.496,0.1048,1.0,0.7103,0.75,0.6782,0.7143,0.6865,0.682,2.617
+title_plus_description,MiniLM-L6-v2 Embeddings + Logistic Regression,PretrainedSemantic+LR,all-MiniLM-L6-v2 (mean),"{""C"": 50.0}",0.625,0.0768,1.0,0.7394,0.75,0.7929,0.7381,0.7342,0.737,4.123
+title_only,BGE-Small-EN-v1.5 Embeddings + Logistic Regression,PretrainedSemantic+LR,bge-small-en-v1.5 (cls),"{""C"": 0.5}",0.6409,0.0788,0.9841,0.7223,0.7083,0.7227,0.7262,0.6868,0.6844,3.529
+title_plus_description,BGE-Small-EN-v1.5 Embeddings + Logistic Regression,PretrainedSemantic+LR,bge-small-en-v1.5 (cls),"{""C"": 2.0}",0.6508,0.0959,1.0,0.6509,0.6667,0.6796,0.6488,0.6329,0.6366,5.926
+title_only,DistilBERT-MNLI (Zero-Shot NLI),ZeroShotNLI,typeform/distilbert-base-uncased-mnli,"{""template"": ""This e-commerce product belongs to the category {}.""}",0.0,0.0,0.0,0.3803,0.375,0.0,0.0,0.3124,0.0,6.6
+title_plus_description,DistilBERT-MNLI (Zero-Shot NLI),ZeroShotNLI,typeform/distilbert-base-uncased-mnli,"{""template"": ""This e-commerce product belongs to the category {}.""}",0.0,0.0,0.0,0.2535,0.25,0.0,0.0,0.1889,0.0,16.1
+title_only,BGE-Small-EN-v1.5 (Zero-Shot Prototype),ZeroShotSemantic,bge-small-en-v1.5 (cls) + label names,"{""template"": ""E-commerce product category: {label}""}",0.627,0.0,0.627,0.7163,0.75,0.744,0.7202,0.717,0.7146,2.035
+title_only,BGE-Small-EN-v1.5 Hybrid (LR + Label Prototype),HybridSemantic,bge-small-en-v1.5 (LR + label proto),"{""C"": 2.0, ""alpha"": 0.25, ""temperature"": 0.08}",0.7143,0.1008,0.986,0.7344,0.7917,0.7261,0.7381,0.7181,0.7141,2.035
+title_plus_description,BGE-Small-EN-v1.5 (Zero-Shot Prototype),ZeroShotSemantic,bge-small-en-v1.5 (cls) + label names,"{""template"": ""E-commerce product category: {label}""}",0.6786,0.0,0.6786,0.8008,0.7917,0.849,0.8036,0.8085,0.8058,3.962
+title_plus_description,BGE-Small-EN-v1.5 Hybrid (LR + Label Prototype),HybridSemantic,bge-small-en-v1.5 (LR + label proto),"{""C"": 2.0, ""alpha"": 0.4, ""temperature"": 0.04}",0.7718,0.0829,0.9581,0.8491,0.8333,0.85,0.8512,0.8377,0.8387,3.962

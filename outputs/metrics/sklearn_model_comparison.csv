@@ -1,0 +1,15 @@
+mode,model_name,family,features,best_params,cv_mean_accuracy,cv_std_accuracy,train_accuracy,val_accuracy,val_family_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,fit_cv_seconds
+title_only,MultinomialNB (Word 1-2),MultinomialNB,"word(1,2)","{""clf__alpha"": 1.0}",0.2551,0.0774,1.0,0.3431,0.3333,0.3742,0.3452,0.3365,0.3318,0.918
+title_only,MultinomialNB (Word+Char),MultinomialNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 1.0}",0.217,0.0789,1.0,0.4095,0.4167,0.4885,0.4107,0.4219,0.4184,3.934
+title_only,ComplementNB (Word 1-2),ComplementNB,"word(1,2)","{""clf__alpha"": 0.5}",0.2672,0.0933,1.0,0.331,0.3333,0.3668,0.3333,0.3278,0.323,0.929
+title_only,ComplementNB (Word+Char),ComplementNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.1929,0.0793,1.0,0.3732,0.375,0.4444,0.375,0.3792,0.3751,3.911
+title_only,LogisticRegression (Word 1-2),LogisticRegression,"word(1,2)","{""clf__C"": 10.0}",0.2431,0.0756,1.0,0.3431,0.3333,0.4165,0.3452,0.3591,0.3547,1.733
+title_only,LogisticRegression (Char 3-5),LogisticRegression,"char_wb(3,5)","{""clf__C"": 0.5}",0.213,0.08,1.0,0.3159,0.3333,0.3871,0.3155,0.3194,0.3176,16.387
+title_only,LogisticRegression (Word+Char),LogisticRegression,"word(1,2)+char_wb(3,5)","{""clf__C"": 1.0}",0.219,0.0778,1.0,0.4155,0.4167,0.4931,0.4167,0.4278,0.4244,16.011
+title_plus_description,MultinomialNB (Word 1-2),MultinomialNB,"word(1,2)","{""clf__alpha"": 0.05}",0.4004,0.1628,1.0,0.3853,0.375,0.4888,0.381,0.4126,0.4175,2.259
+title_plus_description,MultinomialNB (Word+Char),MultinomialNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.4022,0.0594,1.0,0.4577,0.4583,0.5595,0.4583,0.4797,0.477,13.292
+title_plus_description,ComplementNB (Word 1-2),ComplementNB,"word(1,2)","{""clf__alpha"": 0.5}",0.3764,0.1037,1.0,0.4165,0.4167,0.4286,0.4107,0.3996,0.4052,2.002
+title_plus_description,ComplementNB (Word+Char),ComplementNB,"word(1,2)+char_wb(3,5)","{""clf__alpha"": 0.05}",0.4159,0.1354,1.0,0.3803,0.375,0.372,0.375,0.3583,0.3634,12.988
+title_plus_description,LogisticRegression (Word 1-2),LogisticRegression,"word(1,2)","{""clf__C"": 2.0}",0.3744,0.0795,1.0,0.4879,0.5,0.5309,0.4881,0.4884,0.4886,6.148
+title_plus_description,LogisticRegression (Char 3-5),LogisticRegression,"char_wb(3,5)","{""clf__C"": 10.0}",0.3859,0.1119,1.0,0.4648,0.4583,0.4311,0.4583,0.4264,0.4324,21.505
+title_plus_description,LogisticRegression (Word+Char),LogisticRegression,"word(1,2)+char_wb(3,5)","{""clf__C"": 2.0}",0.3921,0.1191,1.0,0.501,0.5,0.4654,0.494,0.4639,0.4704,23.183

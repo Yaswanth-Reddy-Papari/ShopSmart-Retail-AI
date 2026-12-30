@@ -1,0 +1,81 @@
+{
+  "raw_hashes": {
+    "aiml_shopmart_products.csv": {
+      "bytes": 771821,
+      "sha256": "90876f2bf60aebe97418fc985aaf8e323ac8f216f2ac3b88f053a31fb08ce3d2"
+    },
+    "aiml_product_reviews.csv": {
+      "bytes": 88574,
+      "sha256": "af496bfc63db863f784a0e7468f0ffdcef7bfb327c5b67cfe64ef7fb02816850"
+    },
+    "aiml_ecommerce_tests.json": {
+      "bytes": 12091,
+      "sha256": "49475be09483dedfb79c50a8bc48cc877308d63304a8e9cd531c27eb17ef69ec"
+    }
+  },
+  "split_sizes": {
+    "train": 3010,
+    "val": 994,
+    "test": 996
+  },
+  "split_families": {
+    "train": 72,
+    "val": 24,
+    "test": 24
+  },
+  "overlaps": {
+    "family_id": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "title_norm": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "base_title_norm": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "description_norm": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "product_id": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "baseline_discrepancy": {
+    "week1_fixed_c1_title_only": {
+      "val_accuracy": 0.337,
+      "correct_rows": 335,
+      "total_rows": 994,
+      "C": 1.0,
+      "macro_f1": 0.351
+    },
+    "phase5_tuned_c10_title_only": {
+      "val_accuracy": 0.3431,
+      "correct_rows": 341,
+      "total_rows": 994,
+      "best_params": "{\"clf__C\": 10.0}",
+      "cv_mean_accuracy": 0.2431,
+      "macro_f1": 0.3591
+    },
+    "difference_rows": 6,
+    "explanation": "33.70% (335/994) is the exact Week 1 baseline with fixed regularization C=1.0 (reconfirmed directly from outputs/metrics/baseline_predictions.csv). 34.31% (341/994) is from the Phase 5 GridSearchCV run where C was tuned to C=10.0 on 6-fold StratifiedGroupKFold (a difference of 6 validation rows, i.e., one variant title). Both results are correct for their respective regularization settings."
+  },
+  "week1_approved_hashes": {
+    "baseline_confusion_matrix.png": "ca99ca1048bd200e755935ecb0a6fbaee8475d46a5db67bafd4bc10cc325c150",
+    "baseline_results.json": "b012df5c959c8653c0b44feb49baa2d801d10176a040e976b75c4fc46ef8ac2a",
+    "Week_1_Acceptance_Criteria_Map.md": "e68ed79b11ccd0b6989eeabd208fcfc36a7d507e5bcb8558bf53722d172a0116",
+    "Week_1_Client_Brief.md": "0518060fcabb5c691be6c620cef0527d5bb44f287d1fc3e084decc5580bba045",
+    "Week_1_Data_Inventory.md": "4cb76565bd60057945074cee2b0fd32a503008eef18b1d4b7f5935433206ca84",
+    "Week_1_Dataset_and_Baseline_Report.pdf": "c7d99f0fd4cbe0cdbcb6365290c52400f7c4d9f8d0eb02b170ca17d53908bb16",
+    "Week_1_Portal_Submission_Text.txt": "290658ab2abf2930da5f121aab734fe0532d36f789d346c8ad0eb7236326e735"
+  }
+}

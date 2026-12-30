@@ -1,0 +1,502 @@
+{
+  "generated_at_utc": "2026-12-29T13:19:31.437818+00:00",
+  "product_catalog": {
+    "filename": "aiml_shopmart_products.csv",
+    "rows": 5000,
+    "columns": 5,
+    "column_names": [
+      "product_id",
+      "product_title",
+      "description",
+      "category",
+      "price_inr"
+    ],
+    "missing_values_per_column": {
+      "product_id": 0,
+      "product_title": 0,
+      "description": 0,
+      "category": 0,
+      "price_inr": 0
+    },
+    "empty_strings_per_column": {
+      "product_id": 0,
+      "product_title": 0,
+      "description": 0,
+      "category": 0,
+      "price_inr": 0
+    },
+    "exact_duplicate_rows": 0,
+    "unique_product_ids": 5000,
+    "unique_titles_raw": 840,
+    "unique_titles_normalized": 840,
+    "unique_base_titles": 120,
+    "unique_descriptions_raw": 120,
+    "unique_descriptions_normalized": 120,
+    "unique_product_families": 120,
+    "num_categories": 12,
+    "category_counts": {
+      "Automotive": 420,
+      "Beauty & Personal Care": 420,
+      "Books": 420,
+      "Electronics": 420,
+      "Fashion": 420,
+      "Grocery & Food": 420,
+      "Health & Wellness": 420,
+      "Home & Kitchen": 420,
+      "Office Supplies": 420,
+      "Pet Supplies": 380,
+      "Sports & Outdoors": 420,
+      "Toys & Games": 420
+    },
+    "families_per_category": {
+      "Automotive": 10,
+      "Beauty & Personal Care": 10,
+      "Books": 10,
+      "Electronics": 10,
+      "Fashion": 10,
+      "Grocery & Food": 10,
+      "Health & Wellness": 10,
+      "Home & Kitchen": 10,
+      "Office Supplies": 10,
+      "Pet Supplies": 10,
+      "Sports & Outdoors": 10,
+      "Toys & Games": 10
+    },
+    "variant_counts": {
+      "Base": 715,
+      "Pro": 715,
+      "Plus": 714,
+      "Lite": 714,
+      "Combo Pack": 714,
+      "Bundle": 714,
+      "Value Edition": 714
+    },
+    "majority_class_count": 420,
+    "majority_class_proportion": 0.084,
+    "minority_class_name": "Pet Supplies",
+    "minority_class_count": 380,
+    "label_consistency_checks": {
+      "descriptions_with_multiple_categories": 0,
+      "titles_with_multiple_descriptions": 0,
+      "base_titles_with_multiple_descriptions": 0,
+      "descriptions_with_multiple_base_titles": 0,
+      "unique_titles_per_family_distribution": {
+        "7": 120
+      }
+    },
+    "family_row_count_stats": {
+      "min": 35,
+      "median": 42.0,
+      "mean": 41.67,
+      "max": 42
+    },
+    "title_word_count_stats": {
+      "min": 3,
+      "median": 5.0,
+      "mean": 5.12,
+      "p95": 7.0,
+      "max": 8
+    },
+    "title_char_count_stats": {
+      "min": 15,
+      "median": 32.0,
+      "mean": 32.31,
+      "p95": 42.0,
+      "max": 49
+    },
+    "description_word_count_stats": {
+      "min": 9,
+      "median": 12.0,
+      "mean": 12.13,
+      "p95": 15.0,
+      "max": 16
+    },
+    "description_char_count_stats": {
+      "min": 75,
+      "median": 87.0,
+      "mean": 87.02,
+      "p95": 97.0,
+      "max": 113
+    },
+    "combined_word_count_stats": {
+      "min": 13,
+      "median": 17.0,
+      "mean": 17.24,
+      "p95": 20.0,
+      "max": 22
+    },
+    "price_inr_stats_catalog_only": {
+      "min": 200.0,
+      "p25": 2429.0,
+      "median": 4656.0,
+      "mean": 4630.89,
+      "p75": 6802.0,
+      "max": 8999.0,
+      "std": 2520.56,
+      "negative_or_zero_count": 0
+    },
+    "non_ascii_titles": [
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Pro",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Plus",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Lite",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Combo Pack",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Bundle",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Whiteboard 90×60cm Self-Adhesive Value Edition",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      }
+    ],
+    "non_ascii_descriptions": [
+      {
+        "text": "Granite-coated surface, induction compatible, PFOA-free, oven safe to 220°C.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "1850W rapid boil, 360° swivel base, auto shut-off, boil-dry protection, BPA free.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "Heat resistant to 230°C, flexible head, seamless design, dishwasher safe, multiple colours.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "Stainless steel carousel with 12 labelled glass jars, 360° rotation, refillable lids.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "Fits 60–100cm frames, 150kg capacity, foam-padded grips, includes dip attachment.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "360ml BPA-free flask, phone pocket, reflective strips, adjustable waistband 60–130cm.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "Mummy design, comfort rating -5°C, water-resistant shell, compression sack included.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "2–6 players, ages 8+, takes 45–90 minutes, includes board, cards, tokens, dice.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "Premium-quality interlocking pieces, finished size 70×50cm, comes with poster guide.",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Double-sided cards covering maths, phonics, and sight words for ages 3–8 years.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "Automatic upper arm cuff, WHO indicator, memory for 2 users × 60 readings, irregular heartbeat alert.",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Graduated 20–30mmHg compression, moisture-wicking nylon, suitable for travel and work.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "Sony STARVIS sensor, 170° wide angle, night vision, loop recording, G-sensor, Wi-Fi app.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "360° rotation, one-touch release, compatible with 4–7 inch devices, strong suction cup.",
+        "chars": [
+          "U+00B0 (°)",
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "170° wide angle, waterproof IP68, night vision, universal fit, 7-inch LCD monitor included.",
+        "chars": [
+          "U+00B0 (°)"
+        ]
+      },
+      {
+        "text": "Genuine leather with microfibre lining, fits 37–39cm wheels, anti-slip perforated design.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      },
+      {
+        "text": "10W Qi charging zone, PU leather surface, cable management clip, 80×40cm size.",
+        "chars": [
+          "U+00D7 (×)"
+        ]
+      },
+      {
+        "text": "Height-adjustable from 13–48cm, dual monitor platform with keyboard tray, steel frame.",
+        "chars": [
+          "U+2013 (–)"
+        ]
+      }
+    ],
+    "suspicious_typos": [
+      "Stapless Stapler 20-Sheet (likely typo for 'Stapleless')"
+    ],
+    "whitespace_issues": {
+      "titles_with_leading_trailing_ws": 0,
+      "descriptions_with_leading_trailing_ws": 0
+    },
+    "modeling_feature_policy": {
+      "allowed_inputs": [
+        "product_title",
+        "description"
+      ],
+      "target": "category",
+      "excluded_features": [
+        "product_id",
+        "category",
+        "price_inr"
+      ]
+    }
+  },
+  "product_reviews": {
+    "filename": "aiml_product_reviews.csv",
+    "rows": 800,
+    "columns": 11,
+    "column_names": [
+      "review_id",
+      "product_id",
+      "category",
+      "rating",
+      "review_date",
+      "verified_purchase",
+      "helpful_votes",
+      "review_length_chars",
+      "contains_image",
+      "sentiment",
+      "review_text"
+    ],
+    "missing_values_per_column": {
+      "review_id": 0,
+      "product_id": 0,
+      "category": 0,
+      "rating": 0,
+      "review_date": 0,
+      "verified_purchase": 0,
+      "helpful_votes": 0,
+      "review_length_chars": 0,
+      "contains_image": 0,
+      "sentiment": 0,
+      "review_text": 0
+    },
+    "exact_duplicate_rows": 0,
+    "unique_review_ids": 800,
+    "unique_product_ids": 200,
+    "unique_review_texts": 8,
+    "review_text_counts": {
+      "Excellent! Exceeded expectations. Will buy again.": 123,
+      "Great product, exactly as described. Fast delivery!": 107,
+      "Good quality but slightly expensive. Would recommend.": 102,
+      "Average product. Packaging could be better.": 101,
+      "Best purchase this year. Highly recommended!": 97,
+      "Works perfectly. Customer support was helpful.": 96,
+      "Damaged on arrival. Replacement was sent promptly.": 93,
+      "Disappointed with quality. Not worth the price.": 81
+    },
+    "sentiment_counts": {
+      "positive": 483,
+      "negative": 166,
+      "neutral": 151
+    },
+    "rating_counts": {
+      "1": 28,
+      "2": 35,
+      "3": 63,
+      "4": 268,
+      "5": 406
+    },
+    "category_counts": {
+      "Beauty": 102,
+      "Home & Kitchen": 98,
+      "Books": 88,
+      "Electronics": 86,
+      "Clothing": 84,
+      "Auto": 84,
+      "Toys": 76,
+      "Sports": 72,
+      "Furniture": 57,
+      "Grocery": 53
+    },
+    "date_range": {
+      "min": "2023-01-01",
+      "max": "2024-12-31"
+    },
+    "verified_purchase_rate": 0.755,
+    "contains_image_rate": 0.2487,
+    "id_format_comparison": {
+      "products_sample": [
+        "PROD-00001",
+        "PROD-00002",
+        "PROD-00003",
+        "PROD-00004",
+        "PROD-00005"
+      ],
+      "products_digit_lengths": [
+        5
+      ],
+      "reviews_sample": [
+        "PROD-0019",
+        "PROD-0023",
+        "PROD-0044",
+        "PROD-0193",
+        "PROD-0195"
+      ],
+      "reviews_digit_lengths": [
+        4
+      ],
+      "exact_id_overlap": 0,
+      "numeric_id_overlap_note": "Zero exact ID overlap (PROD-00001 five-digit format vs PROD-0195 four-digit format). Categories also diverge, confirming reviews must NOT be joined to product catalog."
+    },
+    "category_taxonomy_mismatch": {
+      "in_products_only": [
+        "Automotive",
+        "Beauty & Personal Care",
+        "Fashion",
+        "Grocery & Food",
+        "Health & Wellness",
+        "Office Supplies",
+        "Pet Supplies",
+        "Sports & Outdoors",
+        "Toys & Games"
+      ],
+      "in_reviews_only": [
+        "Auto",
+        "Beauty",
+        "Clothing",
+        "Furniture",
+        "Grocery",
+        "Sports",
+        "Toys"
+      ],
+      "shared_exact": [
+        "Books",
+        "Electronics",
+        "Home & Kitchen"
+      ]
+    },
+    "rating_vs_sentiment_anomalies": {
+      "rating_4_or_5_not_positive": 263,
+      "rating_1_or_2_not_negative": 52,
+      "crosstab": {
+        "1": {
+          "negative": 6,
+          "neutral": 8,
+          "positive": 14
+        },
+        "2": {
+          "negative": 5,
+          "neutral": 4,
+          "positive": 26
+        },
+        "3": {
+          "negative": 18,
+          "neutral": 13,
+          "positive": 32
+        },
+        "4": {
+          "negative": 60,
+          "neutral": 61,
+          "positive": 147
+        },
+        "5": {
+          "negative": 77,
+          "neutral": 65,
+          "positive": 264
+        }
+      }
+    },
+    "review_length_char_mismatch_count": 800,
+    "usage_policy": "Supplementary independent analytics only. Do NOT merge with product catalog due to incompatible product_id padding and divergent category taxonomy."
+  },
+  "ecommerce_tests": {
+    "filename": "aiml_ecommerce_tests.json",
+    "num_test_cases": 50,
+    "model_targets": {
+      "purchase_prediction": 50
+    },
+    "expected_label_distribution": {
+      "1": 32,
+      "0": 18
+    },
+    "input_fields": [
+      "category",
+      "prior_purchases",
+      "session_mins",
+      "user_device"
+    ],
+    "input_category_counts": {
+      "Beauty": 7,
+      "Toys": 7,
+      "Electronics": 6,
+      "Sports": 6,
+      "Clothing": 6,
+      "Grocery": 4,
+      "Home & Kitchen": 4,
+      "Furniture": 4,
+      "Auto": 3,
+      "Books": 3
+    },
+    "usage_policy": "Do NOT use for product category classification evaluation. All 50 test cases target binary purchase_prediction using behavioral session fields."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "class_imbalance_note": "11 categories contain 420 records each (8.40% share); Pet Supplies contains 380 records (7.60% share), an imbalance ratio of only 1.11:1. Oversampling (SMOTE) is intentionally avoided because exact text duplication already exists and oversampling before splitting would introduce severe leakage.",
+  "avg_val_macro_f1_by_class_weight": {
+    "balanced": 0.4159,
+    "none": 0.4122
+  },
+  "avg_pet_recall_by_class_weight": {
+    "balanced": 0.2976,
+    "none": 0.2857
+  },
+  "best_per_mode": {
+    "title_only": {
+      "mode": "title_only",
+      "ngram_config": "word(1,2)+char_wb(3,5)",
+      "class_weight": "balanced",
+      "best_C": 10.0,
+      "cv_macro_f1": 0.1881,
+      "val_accuracy": 0.4155,
+      "val_macro_precision": 0.4947,
+      "val_macro_recall": 0.4167,
+      "val_macro_f1": 0.4292,
+      "val_weighted_f1": 0.4258,
+      "pet_supplies_recall": 0.5,
+      "pet_supplies_f1": 0.6667,
+      "fit_seconds": 29.2
+    },
+    "title_plus_description": {
+      "mode": "title_plus_description",
+      "ngram_config": "word(1,3)+char_wb(3,5)",
+      "class_weight": "balanced",
+      "best_C": 10.0,
+      "cv_macro_f1": 0.3574,
+      "val_accuracy": 0.4708,
+      "val_macro_precision": 0.4473,
+      "val_macro_recall": 0.4643,
+      "val_macro_f1": 0.4409,
+      "val_weighted_f1": 0.4471,
+      "pet_supplies_recall": 0.0,
+      "pet_supplies_f1": 0.0,
+      "fit_seconds": 163.58
+    }
+  }
+}

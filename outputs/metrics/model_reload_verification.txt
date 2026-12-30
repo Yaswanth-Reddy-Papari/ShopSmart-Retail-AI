@@ -1,0 +1,19 @@
+SHOPSMART RETAIL — FRESH-PROCESS MODEL RELOAD VERIFICATION
+Timestamp (UTC): 2026-12-29T14:25:01.559448+00:00
+Python Executable: C:\Users\mr027\OneDrive\Documents\CYNARIS\ShopSmart_Retail_Client_Project\venv\Scripts\python.exe
+Model ID: shopsmart-bge-small-hybrid-v1
+Model Name: BGE-Small-EN-v1.5 Hybrid (LR + Label Prototype)
+Pipeline Artifact: models/production_pipeline.joblib (113.5 KB)
+Local Encoder Directory: models\encoders\bge-small-en-v1.5 (128.18 MB)
+Classes Count: 12
+Tolerance: atol=1e-6
+
+Sample-by-Sample Fresh-Process Parity Check:
+  PASS | mode=title_plus_description | Wireless Bluetooth Headphones Pro   | pred=Electronics            | conf=0.5433 | max_abs_diff=0.00e+00
+  PASS | mode=title_plus_description | Stainless Steel Chef Knife Set      | pred=Home & Kitchen         | conf=0.6056 | max_abs_diff=0.00e+00
+  PASS | mode=title_only             | Organic Green Tea Bags 100-Pack     | pred=Grocery & Food         | conf=0.2413 | max_abs_diff=0.00e+00
+  PASS | mode=title_plus_description | Car Battery Jump Starter            | pred=Automotive             | conf=0.3172 | max_abs_diff=0.00e+00
+  PASS | mode=title_only             | Adjustable Nylon Dog Harness        | pred=Pet Supplies           | conf=0.3792 | max_abs_diff=0.00e+00
+
+OVERALL RESULT: PASS (max_abs_diff=0.00e+00 <= 1.00e-06)
+Dependencies verified offline: tokenizer, encoder weights, LogisticRegression head, label prototypes, class mapping.

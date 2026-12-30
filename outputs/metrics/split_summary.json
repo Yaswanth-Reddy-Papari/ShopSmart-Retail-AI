@@ -1,0 +1,141 @@
+{
+  "random_seed": 42,
+  "strategy": "stratified_group_split_by_product_family",
+  "target_group_ratios": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "total_rows": 5000,
+  "total_groups": 120,
+  "total_categories": 12,
+  "splits": {
+    "train": {
+      "rows": 3010,
+      "row_share": 0.602,
+      "groups": 72,
+      "group_share": 0.6,
+      "unique_titles": 504,
+      "unique_descriptions": 72,
+      "category_row_counts": {
+        "Automotive": 252,
+        "Beauty & Personal Care": 252,
+        "Books": 252,
+        "Electronics": 252,
+        "Fashion": 252,
+        "Grocery & Food": 252,
+        "Health & Wellness": 252,
+        "Home & Kitchen": 252,
+        "Office Supplies": 252,
+        "Pet Supplies": 238,
+        "Sports & Outdoors": 252,
+        "Toys & Games": 252
+      },
+      "category_group_counts": {
+        "Automotive": 6,
+        "Beauty & Personal Care": 6,
+        "Books": 6,
+        "Electronics": 6,
+        "Fashion": 6,
+        "Grocery & Food": 6,
+        "Health & Wellness": 6,
+        "Home & Kitchen": 6,
+        "Office Supplies": 6,
+        "Pet Supplies": 6,
+        "Sports & Outdoors": 6,
+        "Toys & Games": 6
+      }
+    },
+    "val": {
+      "rows": 994,
+      "row_share": 0.1988,
+      "groups": 24,
+      "group_share": 0.2,
+      "unique_titles": 168,
+      "unique_descriptions": 24,
+      "category_row_counts": {
+        "Automotive": 84,
+        "Beauty & Personal Care": 84,
+        "Books": 84,
+        "Electronics": 84,
+        "Fashion": 84,
+        "Grocery & Food": 84,
+        "Health & Wellness": 84,
+        "Home & Kitchen": 84,
+        "Office Supplies": 84,
+        "Pet Supplies": 70,
+        "Sports & Outdoors": 84,
+        "Toys & Games": 84
+      },
+      "category_group_counts": {
+        "Automotive": 2,
+        "Beauty & Personal Care": 2,
+        "Books": 2,
+        "Electronics": 2,
+        "Fashion": 2,
+        "Grocery & Food": 2,
+        "Health & Wellness": 2,
+        "Home & Kitchen": 2,
+        "Office Supplies": 2,
+        "Pet Supplies": 2,
+        "Sports & Outdoors": 2,
+        "Toys & Games": 2
+      }
+    },
+    "test": {
+      "rows": 996,
+      "row_share": 0.1992,
+      "groups": 24,
+      "group_share": 0.2,
+      "unique_titles": 168,
+      "unique_descriptions": 24,
+      "category_row_counts": {
+        "Automotive": 84,
+        "Beauty & Personal Care": 84,
+        "Books": 84,
+        "Electronics": 84,
+        "Fashion": 84,
+        "Grocery & Food": 84,
+        "Health & Wellness": 84,
+        "Home & Kitchen": 84,
+        "Office Supplies": 84,
+        "Pet Supplies": 72,
+        "Sports & Outdoors": 84,
+        "Toys & Games": 84
+      },
+      "category_group_counts": {
+        "Automotive": 2,
+        "Beauty & Personal Care": 2,
+        "Books": 2,
+        "Electronics": 2,
+        "Fashion": 2,
+        "Grocery & Food": 2,
+        "Health & Wellness": 2,
+        "Home & Kitchen": 2,
+        "Office Supplies": 2,
+        "Pet Supplies": 2,
+        "Sports & Outdoors": 2,
+        "Toys & Games": 2
+      }
+    }
+  },
+  "leakage_checks": {
+    "family_id_train_vs_val": 0,
+    "family_id_train_vs_test": 0,
+    "family_id_val_vs_test": 0,
+    "title_norm_train_vs_val": 0,
+    "title_norm_train_vs_test": 0,
+    "title_norm_val_vs_test": 0,
+    "base_title_norm_train_vs_val": 0,
+    "base_title_norm_train_vs_test": 0,
+    "base_title_norm_val_vs_test": 0,
+    "description_norm_train_vs_val": 0,
+    "description_norm_train_vs_test": 0,
+    "description_norm_val_vs_test": 0,
+    "product_id_train_vs_val": 0,
+    "product_id_train_vs_test": 0,
+    "product_id_val_vs_test": 0
+  },
+  "all_categories_present_in_all_splits": true,
+  "zero_leakage_verified": true
+}
